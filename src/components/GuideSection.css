@@ -1,0 +1,370 @@
+.guide {
+  border-top: none;
+  background: #f3f2ef;
+  padding: 7rem 0 2rem;
+}
+
+.guide__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.guide__intro {
+  text-align: center;
+  padding: 0 0 4.75rem;
+}
+
+.guide__title {
+  font-family: var(--font-serif);
+  font-size: clamp(3.2rem, 5.6vw, 5.4rem);
+  font-weight: 400;
+  font-style: normal;
+  color: var(--color-accent);
+  margin-bottom: 1rem;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.guide__subtitle {
+  font-size: 1.05rem;
+  color: #262626;
+  max-width: 760px;
+  margin: 0 auto;
+  line-height: 1.45;
+}
+
+.guide__block {
+  background: transparent;
+  padding: 0 0 5.5rem;
+  border-top: none;
+}
+
+.guide__block-inner {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 5.5rem;
+  align-items: start;
+}
+
+.guide__text {
+  max-width: 560px;
+}
+
+.guide__city-label {
+  display: block;
+  margin-bottom: 0.8rem;
+  color: var(--color-accent);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.guide__city-name {
+  font-family: var(--font-serif);
+  font-size: clamp(3rem, 5vw, 4.6rem);
+  font-weight: 400;
+  font-style: normal;
+  color: var(--color-dark);
+  margin-bottom: 1.5rem;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.guide__desc {
+  font-size: 1rem;
+  color: #7d7d7d;
+  line-height: 1.75;
+  margin-bottom: 2rem;
+  max-width: 470px;
+}
+
+.guide__details {
+  list-style: none;
+  margin: 0 0 2.25rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.guide__detail {
+  display: flex;
+  gap: 0.85rem;
+  font-size: 0.95rem;
+  color: #d89a2b;
+  line-height: 1.55;
+  align-items: flex-start;
+}
+
+.guide__detail-dot {
+  color: #d89a2b;
+  font-size: 1rem;
+  line-height: 1;
+  margin-top: 0.18rem;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.guide__detail-dot svg {
+  width: 16px;
+  height: 16px;
+  color: #d89a2b !important;
+  stroke: #d89a2b !important;
+  fill: none;
+}
+
+.guide__detail strong {
+  display: block;
+  font-weight: 600;
+  color: #232323;
+  margin-bottom: 0.12rem;
+}
+
+.guide__detail span {
+  display: block;
+  color: #7d7d7d;
+  font-size: 0.86rem;
+}
+
+.guide__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 600px;
+  height: 54px;
+  padding: 0 28px;
+  background: #e5a126;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 0;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.guide__cta:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.guide__cta-arrow {
+  margin-left: 25px;
+  font-size: 1rem;
+}
+
+.guide__cta--right {
+  margin-left: auto;
+}
+
+.guide__cta-arrow--left {
+  margin-right: 12px;
+  margin-left: 0;
+}
+
+.guide__images {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  grid-template-rows: 230px 150px;
+  gap: 0.6rem;
+  align-items: stretch;
+}
+
+.guide__img {
+  overflow: hidden;
+  background: #ece9e2;
+}
+
+.guide__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.guide__img:hover img {
+  transform: scale(1.04);
+}
+
+.guide__img--tall {
+  grid-column: 1 / -1;
+  grid-row: 1 / 2;
+  aspect-ratio: auto;
+}
+
+.guide__img--small {
+  aspect-ratio: auto;
+  min-height: 150px;
+}
+
+.guide__img--map {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #efede8;
+  color: #9a9a9a;
+  text-align: center;
+  padding: 1rem;
+}
+
+.guide__map-pin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #d89a2b;
+  margin-bottom: 0.6rem;
+}
+
+.guide__map-pin svg {
+  width: 18px;
+  height: 18px;
+  stroke: #d89a2b;
+}
+
+.guide__map-title {
+  display: block;
+  font-size: 0.78rem;
+  color: #383838;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.guide__map-link {
+  font-size: 0.72rem;
+  color: #aaaaaa;
+}
+
+/* Dubai specific */
+#dubai .guide__block-inner {
+  grid-template-columns: 0.92fr 1.08fr;
+}
+
+#dubai .guide__images {
+  order: 1;
+}
+
+#dubai .guide__text {
+  order: 2;
+  max-width: 560px;
+  margin-left: auto;
+  text-align: right;
+}
+
+#dubai .guide__desc {
+  margin-left: auto;
+}
+
+#dubai .guide__details {
+  align-items: flex-end;
+}
+
+#dubai .guide__detail {
+  justify-content: flex-end;
+  text-align: right;
+}
+
+#dubai .guide__detail > div {
+  order: 1;
+}
+
+#dubai .guide__detail-dot {
+  order: 2;
+  margin-left: 0.6rem;
+  margin-right: 0;
+}
+
+@media (max-width: 1100px) {
+  .guide__block-inner,
+  #dubai .guide__block-inner {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .guide__text,
+  #dubai .guide__text {
+    max-width: 100%;
+    margin-left: 0;
+    text-align: left;
+  }
+
+  .guide__desc,
+  #dubai .guide__desc {
+    margin-left: 0;
+  }
+
+  .guide__details,
+  #dubai .guide__details {
+    align-items: stretch;
+  }
+
+  .guide__detail,
+  #dubai .guide__detail {
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  #dubai .guide__detail > div {
+    order: 2;
+  }
+
+  #dubai .guide__detail-dot {
+    order: 1;
+    margin-left: 0;
+    margin-right: 0.6rem;
+  }
+
+  .guide__cta,
+  .guide__cta--right {
+    min-width: 320px;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .guide {
+    padding: 4.5rem 0 1rem;
+  }
+
+  .guide__inner {
+    padding: 0 16px;
+  }
+
+  .guide__intro {
+    padding-bottom: 3rem;
+  }
+
+  .guide__title {
+    font-size: clamp(2.4rem, 10vw, 3.7rem);
+  }
+
+  .guide__subtitle {
+    font-size: 0.95rem;
+  }
+
+  .guide__city-name {
+    font-size: clamp(2.3rem, 9vw, 3.2rem);
+  }
+
+  .guide__desc {
+    font-size: 0.95rem;
+  }
+
+  .guide__detail {
+    font-size: 0.9rem;
+  }
+
+  .guide__images {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 210px 130px;
+  }
+
+  .guide__cta,
+  .guide__cta--right {
+    min-width: 100%;
+    width: 100%;
+  }
+}
